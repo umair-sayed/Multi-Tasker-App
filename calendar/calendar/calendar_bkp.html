@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Simple Javascript Calendar</title>
+    <link href="css/calendar.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/to-do-styles.css">
+    <script defer src="js/calendar.js"></script>
+  </head>
+  <body>
+    <!-- (A) PERIOD SELECTOR -->
+    <div id="calPeriod">
+      <input id="calBack" type="button" value="&lt;">
+      <select id="calMonth"></select>
+      <input type="number" id="calYear">
+      <input id="calNext" type="button" value="&gt;">
+    </div>
+
+    <!-- (B) CALENDAR -->
+    <div id="calWrap"></div>
+
+    <!-- (C) EVENT FORM -->
+    <dialog id="calForm">
+      <form method="dialog" id="eventForm">
+        <div id="evtClose">X</div>
+        <h2>CALENDAR EVENT</h2>
+        <label>Date</label>
+        <input type="text" id="evtDate" readonly>
+        <label>Details</label>
+        <textarea id="evtTxt" required></textarea>
+
+        <input id="evtDel" type="button" value="Delete">
+        <input id="evtSave" type="submit" value="Save" >
+        <div onclick="location.href='/pari ka proj/to-do/to-do.html';"><input type="button" value="TO-DO"></div>
+        <div onclick="location.href = 'journal.html';"><input type="button" value="JOURNAL"></div>
+      </form>
+
+      <div id="todo-app">
+        <h1>My To-Do List</h1>
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Add a new task...">
+            <button type="submit">Add Task</button>
+        </form>
+        <ul id="todo-list">
+            <!-- Tasks will be added here -->
+        </ul>
+      </div>
+    </dialog>
+  </body>
+</html>

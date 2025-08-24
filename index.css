@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@700&display=swap');
+
+body {
+    background: #F8F8F8;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.custom-field {
+    position: relative;
+    font-size: 160%; 
+    padding-top: 2%; /* changed from 20px to 2% */
+    margin-top: 6%; /* changed from 5px to 0.5% */
+    width: 60%;
+   
+}
+
+.custom-field input {
+    width: 100%; /* changed from 30% to 100% */
+    font-size: auto;
+    border-radius: 0.3vw; /* changed from 3px to 0.3vw */
+    border: 0.15vw solid gray; /* changed from 1.5px to 0.15vw */
+    outline-color: deepskyblue;
+    height: 3vw; /* Set the height of the textbox */
+    padding: 1vw; /* Set padding */
+    background-color:rgb(205, 199, 192);
+    
+}
+
+.custom-field .placeholder {
+    position: absolute;
+    left: 1.2%; /* changed from 12px to 1.2% */
+    top: calc(50% + 0.5%); /* adjusted from 50% + 10px to 50% + 0.5% */
+    transform: translateY(-50%);
+    color: #000000;
+    transition: top 0.3s ease, font-size 0.3s ease, color 0.3s ease;
+    font-size: 80%;
+    margin-left: 5%;
+}
+
+.custom-field input:valid + .placeholder,
+.custom-field input:focus + .placeholder {
+    top: 2.1%; /* changed from 21px to 2.1% */
+    font-size: 60%; /* changed from 10px to 1vw */
+    color: #222;
+    padding: 0.5%; /* changed from 5px to 0.5% */
+    background: white;
+}
+
+.message {
+    font-size: 7%; /* changed from 70px to 7% */
+    font-family: 'Ubuntu', sans-serif;
+    color: steelblue;
+}
+
+.success {
+    font-size: 1.8vw; /* changed from 18px to 1.8vw */
+    margin-top: 1.5%; /* changed from 15px to 1.5% */
+    color: seagreen;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

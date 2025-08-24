@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pocket Planner</title>
+    <link rel="stylesheet" href="to-do.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container" style="max-width: 6000%;">
+        <div class="todo-header">
+            <h2>ToDo List</h2>
+            <img src="notebook.jpg" height="60vh" />
+        </div>
+        <div class="todo-body">
+            <input type="text" id="taskInput" class="todo-input" placeholder="Add your items" />
+            <button id="addTaskBtn">+</button>
+        </div>
+        <h5 id="Alert"></h5>
+        <ul id="taskList" class="list-items"></ul>
+    </div>
+    <script>
+        // Function to retrieve user session data
+        function getUserSession() {
+            const userSession = sessionStorage.getItem("user");
+            if (userSession) {
+                return JSON.parse(userSession);
+            } else {
+                return null;
+            }
+        }
+
+        // Check if user is logged in
+        const user = getUserSession();
+        if (user) {
+            // User is logged in, you can access user information like user.uid, user.email, etc.
+            console.log("User is logged in:", user);
+        } else {
+            alert("Please sign in first");
+            window.location.href = "../../../login.html";
+        }
+    </script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-database.js"></script>
+    <script src="/calendar/calendar/firebase.js"></script>
+    <script type=" text/javascript " src="auth.js"></script>
+    <script type=" text/javascript " src="to-do.js "></script>
+</body>
+
+</html>
